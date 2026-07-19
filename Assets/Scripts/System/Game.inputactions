@@ -1,0 +1,55 @@
+{
+    "version": 1,
+    "name": "Game",
+    "maps": [
+        {
+            "name": "User",
+            "id": "0a2a8e6e-a647-4163-a839-8b4a96dab514",
+            "actions": [
+                {
+                    "name": "Interact",
+                    "type": "Button",
+                    "id": "55bcf14d-cc82-4aa4-847e-910409d73a2d",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Position",
+                    "type": "Value",
+                    "id": "2d605c50-6b43-4e8c-8f47-aaabf2f50b6a",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "28745596-7fd6-4906-892f-b73da2e1728d",
+                    "path": "<Pointer>/press",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Interact",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "483710c5-b0e7-4a3d-9ee9-d90b9c9fdd5a",
+                    "path": "<Pointer>/position",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Position",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
