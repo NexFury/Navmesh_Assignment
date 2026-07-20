@@ -5067,7 +5067,7 @@ MonoBehaviour:
   m_IsOverridingCost: 0
   m_Bidirectional: 1
   m_AutoUpdatePosition: 0
-  m_Area: 3
+  m_Area: 0
 --- !u!114 &1890033755
 MonoBehaviour:
   m_ObjectHideFlags: 0

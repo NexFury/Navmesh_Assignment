@@ -133,13 +133,13 @@ namespace com.Goosebump.Prototype
 
             if(allyCount == 0)
             {
-                spawnToggle.interactable = false;
+                spawnToggle.interactable = spawnToggle.isOn = false;
                 GameResult?.Invoke(false);
             }
 
             if(!tower.isAlive)
             {
-                spawnToggle.interactable = false;
+                spawnToggle.interactable = spawnToggle.isOn = false;
                 GameResult?.Invoke(true);
             }
         }
